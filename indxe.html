@@ -1,0 +1,138 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0, maximum-scale=1.0, user-scalable=no">
+  <title>Happy Girlfriend's Day! 💕</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Cinzel:wght@600;700&family=Great+Vibes&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <div id="wrapper">
+    <h2>Happy Girlfriend's Day!</h2>
+    <h2 id="question">Do You Love me? </h2>
+    <img
+         id="gif"
+         alt="gif"
+         src="https://media.giphy.com/media/FTGah7Mx3ss04PcasF/giphy.gif"
+         />
+    <div id="btn-group">
+      <button id="yes-btn">Yes</button>
+      <button id="no-btn">No</button>
+      <button id="message-btn">My Message</button>
+    </div>
+  </div>
+
+  <!-- Ancient Scroll Modal -->
+  <div id="message-modal" class="modal-overlay hidden">
+    <div class="scroll-wrapper">
+      <button id="close-modal-btn" class="close-btn" aria-label="Close message">&times;</button>
+      
+      <!-- Top Roller -->
+      <div class="scroll-roller top-roller">
+        <div class="handle left-handle"></div>
+        <div class="roller-bar"></div>
+        <div class="handle right-handle"></div>
+      </div>
+      
+      <!-- Scroll Body (Parchment) -->
+      <div class="scroll-body">
+        <div class="scroll-content">
+          <div class="scroll-header">
+            <span class="scroll-ornament">📜</span>
+            <h3 class="scroll-title">My Dearest Love</h3>
+            <div class="scroll-divider">✦ 𝒲𝒾𝓉𝒽 𝒜𝓁𝓁 𝑀𝓎 𝐻𝑒𝒶𝓇𝓉 ✦</div>
+          </div>
+          <div class="scroll-text">
+            <p>Thank you for bringing nothing but joy to my world.</p>
+            <p>To the most beautiful girl in the world, I am the luckiest to have you in my life. I love you.</p>
+            <p>I hope the simplicity of my I love you's do not not take away the depth of how much I truly care for you. Words might fail me but I mean every word of that sentence.</p>
+            <p class="signature">Yours forever & always ❤️</p>
+          </div>
+          <div class="wax-seal">
+            <span class="seal-inner">❤️</span>
+          </div>
+        </div>
+      </div>
+
+      <!-- Bottom Roller -->
+      <div class="scroll-roller bottom-roller">
+        <div class="handle left-handle"></div>
+        <div class="roller-bar"></div>
+        <div class="handle right-handle"></div>
+      </div>
+    </div>
+  </div>
+
+  <!-- Yes Response Modal -->
+  <div id="yes-modal" class="modal-overlay hidden">
+    <div class="yes-modal-card">
+      <button id="close-yes-modal-btn" class="close-btn" aria-label="Close message">&times;</button>
+      <div class="yes-modal-content">
+        <div class="rose-container">
+          <svg class="rose-svg" viewBox="0 0 200 240" width="150" height="180" xmlns="http://www.w3.org/2000/svg">
+            <defs>
+              <radialGradient id="petal-main" cx="50%" cy="30%" r="70%">
+                <stop offset="0%" stop-color="#ff4d6d" />
+                <stop offset="50%" stop-color="#c9184a" />
+                <stop offset="100%" stop-color="#590d22" />
+              </radialGradient>
+              <radialGradient id="petal-light" cx="40%" cy="40%" r="60%">
+                <stop offset="0%" stop-color="#ff758f" />
+                <stop offset="70%" stop-color="#ff4d6d" />
+                <stop offset="100%" stop-color="#a4133c" />
+              </radialGradient>
+              <linearGradient id="stem-grad" x1="0%" y1="0%" x2="100%" y2="0%">
+                <stop offset="0%" stop-color="#2d6a4f" />
+                <stop offset="50%" stop-color="#52b788" />
+                <stop offset="100%" stop-color="#1b4332" />
+              </linearGradient>
+              <linearGradient id="leaf-grad" x1="0%" y1="0%" x2="100%" y2="100%">
+                <stop offset="0%" stop-color="#74c69d" />
+                <stop offset="50%" stop-color="#40916c" />
+                <stop offset="100%" stop-color="#1b4332" />
+              </linearGradient>
+              <filter id="rose-glow" x="-20%" y="-20%" width="140%" height="140%">
+                <feDropShadow dx="0" dy="6" stdDeviation="8" flood-color="#ff4d6d" flood-opacity="0.45" />
+              </filter>
+            </defs>
+            <g filter="url(#rose-glow)">
+              <!-- Stem -->
+              <path d="M 100 130 Q 95 180 105 230" fill="none" stroke="url(#stem-grad)" stroke-width="6" stroke-linecap="round" />
+              <!-- Left Leaf -->
+              <path d="M 98 165 C 70 150 45 165 40 180 C 60 185 85 180 97 172 Z" fill="url(#leaf-grad)" />
+              <path d="M 98 165 Q 68 172 40 180" fill="none" stroke="#1b4332" stroke-width="1.5" />
+              <!-- Right Leaf -->
+              <path d="M 102 185 C 130 170 155 185 160 200 C 140 205 115 200 103 192 Z" fill="url(#leaf-grad)" />
+              <path d="M 102 185 Q 132 192 160 200" fill="none" stroke="#1b4332" stroke-width="1.5" />
+              <!-- Sepals -->
+              <path d="M 85 130 Q 100 145 115 130 Q 108 140 100 148 Q 92 140 85 130 Z" fill="#2d6a4f" />
+              <!-- Rose Petals Outer -->
+              <path d="M 60 95 C 45 65 80 40 100 55 C 120 40 155 65 140 95 C 150 120 115 140 100 135 C 85 140 50 120 60 95 Z" fill="url(#petal-main)" />
+              <path d="M 62 90 C 50 110 75 132 95 132 C 70 125 60 105 62 90 Z" fill="url(#petal-light)" opacity="0.9" />
+              <path d="M 138 90 C 150 110 125 132 105 132 C 130 125 140 105 138 90 Z" fill="url(#petal-light)" opacity="0.9" />
+              <!-- Middle Petals -->
+              <path d="M 72 80 C 65 55 90 45 100 58 C 110 45 135 55 128 80 C 135 102 112 122 100 120 C 88 122 65 102 72 80 Z" fill="url(#petal-light)" />
+              <!-- Inner Bud Wrap -->
+              <path d="M 80 75 C 75 60 95 50 100 62 C 105 50 125 60 120 75 C 125 92 110 106 100 105 C 90 106 75 92 80 75 Z" fill="url(#petal-main)" />
+              <!-- Center Swirl -->
+              <path d="M 90 70 C 88 60 100 55 105 63 C 112 60 112 72 104 76 C 96 80 92 73 98 68 C 102 65 106 68 102 71 Z" fill="#ff758f" />
+              <path d="M 95 67 C 98 62 104 63 103 68 C 102 71 97 70 95 67 Z" fill="#fff0f3" opacity="0.8" />
+            </g>
+          </svg>
+        </div>
+        <h2 class="yes-message">I Love you too, Sophia ❤️</h2>
+        <div class="sparkles-container">
+          <span class="sparkle">💖</span>
+          <span class="sparkle">💕</span>
+          <span class="sparkle">💗</span>
+        </div>
+      </div>
+    </div>
+  </div>
+
+  <script src="scrips.js"></script>
+</body>
+</html>
